@@ -4,7 +4,7 @@
 
 Build window from December 20, 2026 at noon PHT through December 27 at noon PHT. The deadline in Korea is December 27, 2026 at 13:00 KST. Allow time for upload and device tests.
 
-- Confirm itch.io jam membership separately from final submission.
+- [x] Joined the jam on December 26, 2026. Project submission is still pending.
 - Create the game during the jam. Keep source and usage rights for all assets.
 - Export the free browser game. Set pricing to Free Only with donations disabled.
 - Verify the uploaded version with mouse and keyboard on PC and touch on mobile.
